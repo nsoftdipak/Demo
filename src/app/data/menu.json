@@ -1,0 +1,13 @@
+[
+  { "name": "Overview", "icon": "LayoutDashboard" },
+  { "name": "Lesson Planning", "icon": "BookOpen" },
+  { "name": "Attendance", "icon": "ClipboardList" },
+  { "name": "Student Activity Tracking", "icon": "Activity" },
+  { "name": "Report", "icon": "FileText" },
+  { "name": "Parent Communication & Engagement", "icon": "Users" },
+  { "name": "Examination & Assessment Management", "icon": "ClipboardCheck" },
+  { "name": "School Event Participation", "icon": "Calendar" },
+  { "name": "Help", "icon": "HelpCircle" },
+  { "name": "Setting", "icon": "Settings" },
+  { "name": "Support", "icon": "LifeBuoy" }
+]
